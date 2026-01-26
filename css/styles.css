@@ -7,6 +7,17 @@ body {
     font-family: "Roboto", sans-serif;
     color: #2e2f42;
 }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
 ul {
     list-style: none;
     margin: 0;
@@ -283,7 +294,7 @@ nav a:focus {
 .footer-text {
     line-height: 1.5;
     color: #f4f4fd;
-    max-width: 384px;
+    max-width: 264px;
     margin-top: 16px;
 }
 .portfolio-title {
